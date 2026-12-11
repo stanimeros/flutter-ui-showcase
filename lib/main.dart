@@ -40,26 +40,31 @@ class Gallery extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Demos')),
-      body: ListView.separated(
-        padding: const EdgeInsets.all(16),
-        itemCount: demos.length,
-        separatorBuilder: (_, _) => const SizedBox(height: 12),
-        itemBuilder: (context, i) {
-          final demo = demos[i];
-          return Card(
-            clipBehavior: Clip.antiAlias,
-            child: ListTile(
-              contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
-              title: Text(demo.title),
-              subtitle: Text('${demo.id} · ${demo.description}'),
-              trailing: const Icon(Icons.play_arrow_rounded),
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute(builder: demo.builder),
-              ),
+      body: demos.isEmpty
+          ? const Center(child: Text('No demos yet — see IDEAS.md'))
+          : ListView.separated(
+              padding: const EdgeInsets.all(16),
+              itemCount: demos.length,
+              separatorBuilder: (_, _) => const SizedBox(height: 12),
+              itemBuilder: (context, i) {
+                final demo = demos[i];
+                return Card(
+                  clipBehavior: Clip.antiAlias,
+                  child: ListTile(
+                    contentPadding: const EdgeInsets.symmetric(
+                      horizontal: 20,
+                      vertical: 8,
+                    ),
+                    title: Text(demo.title),
+                    subtitle: Text('${demo.id} · ${demo.description}'),
+                    trailing: const Icon(Icons.play_arrow_rounded),
+                    onTap: () =>
+                        Navigator.of(context)
+                            .push(MaterialPageRoute(builder: demo.builder)),
+                  ),
+                );
+              },
             ),
-          );
-        },
-      ),
     );
   }
 }

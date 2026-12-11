@@ -1,17 +1,19 @@
 # flutter-ui-showcase
 
-A gallery of mobile UI pieces built in Flutter: animations, micro-interactions, onboarding
-flows, forms and more. Each piece is a single self-contained widget with no assets, so you can
-copy it into a real app. The app opens on a gallery screen; tap a piece to see it full screen.
+Modern mobile UI concepts built in Flutter, made to be shown off: reels and posts for social
+media, and a portfolio to present our work. Concepts range from single components to short
+multi-screen flows (banking, onboarding, sign-up/login, micro-interactions…). Each one is
+self-contained with no assets. The app opens on a gallery screen; tap a concept to open it.
 
-Every piece also auto-plays and loops, so it can be screen-recorded as a reel without touches.
+Concepts are recorded by using them for real on the simulator or a device, so they are fully
+interactive. Backlog of concepts: [IDEAS.md](IDEAS.md).
 
 ## Run
 
 ```bash
 flutter run                                   # gallery of all demos (tap one to open it)
-flutter run --dart-define=DEMO=like_burst     # one demo full screen, no status bar
-scripts/record.sh like_burst 10               # record 10 s on the iOS Simulator → 9:16 reel
+flutter run --dart-define=DEMO=<id>           # one demo full screen, no status bar
+scripts/record.sh <id> 10                     # record 10 s on the iOS Simulator → 9:16 reel
 ```
 
 `record.sh` boots the simulator (`DEVICE`, default `iPhone 17`), launches the demo, records with
@@ -28,14 +30,16 @@ music and SFX.
 
 | id | What it shows |
 |---|---|
-| `onboarding_flow` | 3 auto-advancing pages, background color morph, parallax text, pill indicator, button that grows into "Get started" |
-| `like_burst` | Heart squash and elastic pop, ring + particle burst, rolling like counter |
+| — | none yet, pick one from [IDEAS.md](IDEAS.md) |
 
 ## Adding a demo
 
-1. `lib/demos/<id>.dart`, one widget, self-contained (no assets or packages unless needed).
-   It must **auto-play and loop** (an `AnimationController..repeat()` or a `Timer`); tapping
-   may replay it.
+1. `lib/demos/<id>/` — one folder per mini project. The entry widget lives in
+   `lib/demos/<id>/<id>.dart`; its screens and components go next to it
+   (e.g. `screens/`, `widgets/`). Self-contained: no imports from other demo folders, no
+   assets or packages unless needed.
+   It should be fully interactive. Auto-play is optional (handy for single animations that are
+   recorded hands-free).
 2. Register it at the top of `demos` in `lib/demos/registry.dart`.
 3. Add a row to the table above.
 4. `flutter analyze`, then `flutter run --dart-define=DEMO=<id>` to check it.

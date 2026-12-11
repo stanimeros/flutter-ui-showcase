@@ -1,8 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'like_burst.dart';
-import 'onboarding_flow.dart';
-
 /// One screen animation. Every demo plays on its own and loops, so it can be
 /// recorded without touching the screen.
 class Demo {
@@ -21,20 +18,7 @@ class Demo {
 }
 
 /// Add new demos here (newest first).
-final demos = <Demo>[
-  Demo(
-    id: 'like_burst',
-    title: 'Like burst',
-    description: 'Heart pop with particles and a rolling counter',
-    builder: (_) => const LikeBurst(),
-  ),
-  Demo(
-    id: 'onboarding_flow',
-    title: 'Onboarding flow',
-    description: 'Auto-advancing pages, color morph, parallax, pill indicator',
-    builder: (_) => const OnboardingFlow(),
-  ),
-];
+final demos = <Demo>[];
 
 Demo? demoById(String id) {
   for (final d in demos) {

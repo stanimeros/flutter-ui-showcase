@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Record one demo on the iOS Simulator and export a 1080x1920 (9:16) reel.
 #
-#   scripts/record.sh <demo-id> [seconds]      e.g. scripts/record.sh like_burst 10
+#   scripts/record.sh <demo-id> [seconds]      e.g. scripts/record.sh banking_2100 10
 #
 # Env: DEVICE (simulator name, default "iPhone 17").
 # Output: recordings/<id>_<timestamp>_raw.mp4 (full simulator screen)
