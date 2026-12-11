@@ -15,7 +15,7 @@ DEVICE="${DEVICE:-iPhone 17}"
 STAMP="$(date +%Y%m%d-%H%M%S)"
 RAW="recordings/${DEMO}_${STAMP}_raw.mp4"
 REEL="recordings/${DEMO}_${STAMP}_reel.mp4"
-LOG="$(mktemp -t demo-flutter-run)"
+LOG="$(mktemp -t flutter-ui-showcase-run)"
 mkdir -p recordings
 
 if ! grep -q "id: '$DEMO'" lib/demos/registry.dart; then

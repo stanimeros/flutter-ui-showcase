@@ -22,7 +22,7 @@ class DemoApp extends StatelessWidget {
   Widget build(BuildContext context) {
     final demo = _demoId.isEmpty ? null : demoById(_demoId);
     return MaterialApp(
-      title: 'Demo Flutter',
+      title: 'Flutter UI Showcase',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         brightness: Brightness.dark,
