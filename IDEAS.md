@@ -13,7 +13,7 @@ Status: 💡 idea · 🛠 building · ✅ built · 🎬 posted
 
 | Status | id | Concept | Hook |
 |---|---|---|---|
-| 💡 | `banking_2100` | Bank app from the year 2100. Dark glass, neon gradients, holographic card that tilts with drag, balance as a glowing orb | Card flips into a 3D hologram, balance digits scramble then lock in |
+| ✅ | `banking_2100` | Bank app from the year 2100. Dark glass, neon gradients, holographic card that tilts with drag, balance as a glowing orb | Card flips into a 3D hologram, balance digits scramble then lock in |
 | 💡 | `card_stack_wallet` | Wallet with stacked cards; tap one and it lifts, the rest fan away | Stack → fan-out → card expands into details screen (hero) |
 | 💡 | `send_money_slider` | Pick a contact from an avatar orbit, enter amount on a custom keypad, slide to send | Slide-to-send thumb fills, card shoots off screen, checkmark burst |
 | 💡 | `spending_rings` | Monthly spending as animated concentric rings per category | Rings sweep in with staggered easing, center total counts up |

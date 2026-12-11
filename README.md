@@ -30,7 +30,7 @@ music and SFX.
 
 | id | What it shows |
 |---|---|
-| — | none yet, pick one from [IDEAS.md](IDEAS.md) |
+| `banking_2100` | Bank app from 2100: hold-the-orb unlock with flash, holographic card (drag to tilt, tap to flip), balance that scrambles in, contacts orbiting in 3D, keypad, slide to send, success burst |
 
 ## Adding a demo
 
