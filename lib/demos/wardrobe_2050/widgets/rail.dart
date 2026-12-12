@@ -22,13 +22,13 @@ class RailPainter extends CustomPainter {
       Offset(l, y),
       Offset(r, y),
       Paint()
-        ..color = _ink.withValues(alpha: 0.75)
-        ..strokeWidth = 1.4,
+        ..color = _ink.withValues(alpha: 0.7)
+        ..strokeWidth = 1.0,
     );
     if (left != null) {
       final stop = Paint()..color = _ink.withValues(alpha: 0.75);
-      canvas.drawCircle(Offset(l, y), 2.6, stop);
-      canvas.drawCircle(Offset(r, y), 2.6, stop);
+      canvas.drawRect(Rect.fromCenter(center: Offset(l, y), width: 3, height: 3), stop);
+      canvas.drawRect(Rect.fromCenter(center: Offset(r, y), width: 3, height: 3), stop);
     }
   }
 

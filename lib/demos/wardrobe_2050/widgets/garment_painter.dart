@@ -1,4 +1,3 @@
-import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
@@ -181,26 +180,33 @@ class _Draw {
     c.drawPath(p, stroke(shade(0.4).withValues(alpha: 0.6), 0.5));
   }
 
-  /// Thin dark wire hanger: shoulder bar (behind the garment).
+  /// Square-cut wire: butt ends and mitred corners, to match the sharp,
+  /// geometric wordmark.
+  Paint wire(double w) => Paint()
+    ..color = const Color(0xFF1A1A1A)
+    ..style = PaintingStyle.stroke
+    ..strokeWidth = w
+    ..strokeCap = StrokeCap.butt
+    ..strokeJoin = StrokeJoin.miter;
+
+  /// Shoulder bar (behind the garment): two straight arms to a sharp peak.
   void _bar({double dy = 0}) {
     final p = Path()
       ..moveTo(15, 34 + dy)
-      ..quadraticBezierTo(50, 19 + dy, 85, 34 + dy);
-    c.drawPath(p, stroke(const Color(0xFF1A1A1A), 1.1));
+      ..lineTo(50, 22 + dy)
+      ..lineTo(85, 34 + dy);
+    c.drawPath(p, wire(0.65));
   }
 
-  /// Thin dark wire hook (in front, over the rail).
+  /// Hook over the rail (rail centre at 50, 7): the stem rises past the
+  /// rail, turns once and drops behind it.
   void _hook({double stemEnd = 24}) {
     final p = Path()
       ..moveTo(50, stemEnd)
-      ..lineTo(50, 13)
-      ..arcTo(
-        Rect.fromCircle(center: const Offset(50, 7), radius: 5.2),
-        pi / 2,
-        -1.45 * pi,
-        false,
-      );
-    c.drawPath(p, stroke(const Color(0xFF1A1A1A), 1.0));
+      ..lineTo(50, 2.5)
+      ..lineTo(55, 2.5)
+      ..lineTo(55, 9);
+    c.drawPath(p, wire(0.6));
   }
 
   // ------------------------------------------------------------------ coat
