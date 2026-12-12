@@ -13,24 +13,32 @@ interactive. Backlog of concepts: [IDEAS.md](IDEAS.md).
 ```bash
 flutter run                                   # gallery of all demos (tap one to open it)
 flutter run --dart-define=DEMO=<id>           # one demo full screen, no status bar
-scripts/record.sh <id> 10                     # record 10 s on the iOS Simulator → 9:16 reel
 ```
-
-`record.sh` boots the simulator (`DEVICE`, default `iPhone 17`), launches the demo, records with
-`simctl io recordVideo`, and writes to `recordings/` (gitignored):
-
-- `<id>_<time>_raw.mp4` — the full simulator screen
-- `<id>_<time>_reel.mp4` — 1080×1920, 60 fps, center-cropped. The crop trims ~10% from the top
-  and bottom, so keep important content away from the screen edges.
-
-The raw file can go straight into a phone mockup in [reelwright](../reelwright) for captions,
-music and SFX.
 
 ## Demos
 
 | id | What it shows |
 |---|---|
+| `wardrobe_2050` | E-shop where the catalogue is a clothing rail: swipe it and every hanger swings, tap a piece and it lifts off into its product page (drag to swing, recolour, size, add-to-bag fly), then bag (quantities, swipe to remove, free-shipping meter) and checkout to an order confirmation. Tap the wordmark to reset |
 | `banking_2100` | Bank app from 2100: hold-the-orb unlock with flash, holographic card (drag to tilt, tap to flip), balance that scrambles in, contacts orbiting in 3D, keypad, slide to send, success burst |
+
+### `wardrobe_2050` brand files
+
+Out of the box it uses a typed wordmark and drawn garments. To use a real logo or product
+photos, drop your own files in (transparent PNGs). They are gitignored and never committed:
+
+- `assets/wardrobe_2050/logo.png`: the wordmark, dark on transparent
+- `assets/wardrobe_2050/products/<slug>_<colour>.png`: a cut-out per colour (0–3), or
+  `<slug>.png` for all colours. Slugs: `coat`, `puffer`, `hoodie`, `tee`, `shirt`,
+  `slip_dress`, `knit_dress`
+
+With a single `<slug>.png`, swatch 0 shows the photo as shot and the other swatches recolour it.
+
+To cut garments out of ordinary photos, name the raw files by slug (`coat.jpg`, `tee_2.png` …)
+in a folder and run `swift scripts/prep_garments.swift <folder>`. It uses macOS Vision subject
+lifting (offline) and writes trimmed transparent PNGs into `assets/wardrobe_2050/products/`.
+
+Then restart the app (a hot reload does not pick up new assets).
 
 ## Adding a demo
 

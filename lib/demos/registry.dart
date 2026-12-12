@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'banking_2100/banking_2100.dart';
+import 'wardrobe_2050/wardrobe_2050.dart';
 
 /// One screen animation. Every demo plays on its own and loops, so it can be
 /// recorded without touching the screen.
@@ -12,7 +13,7 @@ class Demo {
     required this.builder,
   });
 
-  /// Used with `--dart-define=DEMO=<id>` and `scripts/record.sh <id>`.
+  /// Used with `--dart-define=DEMO=<id>`.
   final String id;
   final String title;
   final String description;
@@ -21,6 +22,12 @@ class Demo {
 
 /// Add new demos here (newest first).
 final demos = <Demo>[
+  Demo(
+    id: 'wardrobe_2050',
+    title: 'Wardrobe 2050',
+    description: 'Clothing rail shop: swinging hangers, hero lift, add to bag',
+    builder: (_) => const Wardrobe2050(),
+  ),
   Demo(
     id: 'banking_2100',
     title: 'Banking 2100',

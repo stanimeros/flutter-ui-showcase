@@ -53,6 +53,14 @@ Status: 💡 idea · 🛠 building · ✅ built · 🎬 posted
 | 💡 | `download_button` | Button → progress ring → checkmark → back | Satisfying single-control state machine |
 | 💡 | `rating_stars` | Stars that fill with a wave and react with emoji faces | Face changes expression as rating rises |
 
+## E-commerce
+
+| Status | id | Concept | Hook |
+|---|---|---|---|
+| ✅ | `wardrobe_2050` | Shop whose catalogue is a clothing rail with drawn garments on wooden hangers | Fling the rail, hangers swing like pendulums; tap one and it lifts off into the product page |
+| 💡 | `fitting_room` | Mix-and-match outfit builder: swipe tops and bottoms independently on a mannequin | Swipe top/bottom rails, outfit snaps together, price total rolls |
+| 💡 | `sneaker_360` | Sneaker product page you spin with a finger, colourways repaint it | Drag to rotate, colourway swatch floods across the shoe |
+
 ## Full concept apps (2–4 screens)
 
 | Status | id | Concept | Hook |

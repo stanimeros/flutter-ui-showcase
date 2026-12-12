@@ -47,5 +47,12 @@ app.*.map.json
 # Widget Preview related
 .widget_preview/
 
-# Screen recordings (large, regenerate with scripts/record.sh)
+
+# wardrobe_2050 brand files are supplied locally, not committed
+assets/wardrobe_2050/**
+!assets/wardrobe_2050/.gitkeep
+!assets/wardrobe_2050/products/
+!assets/wardrobe_2050/products/.gitkeep
+
+# Local screen recordings
 /recordings/
