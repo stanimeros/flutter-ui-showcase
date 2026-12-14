@@ -19,11 +19,12 @@ flutter run --dart-define=DEMO=<id>           # one demo full screen, no status 
 
 | id | What it shows |
 |---|---|
+| `vinyl_crate` | Vintage music player: the library is a wooden crate of parody records you flip through (drag down), tap one and the disc slides out of its sleeve and flies onto a walnut turntable, the platter spins up and the tone arm drops the needle. Scratch the record with a finger, drag the arm to scrub, VU meters bounce with the volume knob, lyrics type out, up-next cassettes. Silent: add music in the edit. Chevron puts the record back, wordmark returns to the first one |
 | `cinema_tickets` | Movie tickets: 3D carousel of drawn posters over a blurred backdrop, poster flies into the booking page, pick a date and showtime (taken seats ripple across the hall), tap seats in a curved hall to pop them in the film's colour, pay button morphs to a check, ticket prints out of a slot and the stub tears off when you drag it. ✕ or "Book another film" resets |
 | `wardrobe_rail` | E-shop where the catalogue is a clothing rail: swipe it and every hanger swings, tap a piece and it lifts off into its product page (drag to swing, recolour, size, add-to-bag fly), then bag (quantities, swipe to remove, free-shipping meter) and checkout to an order confirmation. Tap the wordmark to reset |
 | `neon_bank` | Bank app from 2100: hold-the-orb unlock with flash, holographic card (drag to tilt, tap to flip), balance that scrambles in, contacts orbiting in 3D, keypad, slide to send, success burst |
 
-`cinema_tickets` uses `google_fonts` (Bebas Neue + Inter). The fonts download on first launch,
+`cinema_tickets` and `vinyl_crate` use `google_fonts`. The fonts download on first launch,
 so the device needs internet once; after that they are cached.
 
 ### `wardrobe_rail` brand files

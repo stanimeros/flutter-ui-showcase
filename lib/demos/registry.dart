@@ -1,7 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'neon_bank/neon_bank.dart';
 import 'cinema_tickets/cinema_tickets.dart';
+import 'neon_bank/neon_bank.dart';
+import 'vinyl_crate/vinyl_crate.dart';
 import 'wardrobe_rail/wardrobe_rail.dart';
 
 /// One screen animation. Every demo plays on its own and loops, so it can be
@@ -23,6 +24,12 @@ class Demo {
 
 /// Add new demos here (newest first).
 final demos = <Demo>[
+  Demo(
+    id: 'vinyl_crate',
+    title: 'Vinyl Crate',
+    description: 'Flip a record crate, needle drop, scratch, VU meters',
+    builder: (_) => const VinylCrate(),
+  ),
   Demo(
     id: 'cinema_tickets',
     title: 'Cinema Tickets',

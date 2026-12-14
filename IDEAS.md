@@ -73,7 +73,7 @@ Status: 💡 idea · 🛠 building · ✅ built · 🎬 posted
 | 💡 | `travel_boarding_pass` | Boarding pass that tears off with a perforated edge | Drag to tear, stub falls with physics |
 | 💡 | `ai_assistant_orb` | AI assistant screen with a breathing, voice-reactive orb | Orb morphs while "listening", text streams in |
 | ✅ | `cinema_tickets` | Movie tickets: 3D poster carousel → date/time + seat map in a curved hall → ticket prints out of a slot | Tap seats and they pop in the film's colour; drag the stub and the ticket tears off and falls |
-| 💡 | `barista_bar` | Build-your-drink coffee app: espresso, milk, foam and syrup pour into a glass cup as layers | Each tap pours a layer with a sloshing liquid surface; drag the cup to tilt it, lid snaps on, pickup code |
+| ✅ | `vinyl_crate` | Vintage music player: library is a wooden crate of records you flip through, now-playing is a turntable with VU meters, volume knob, typewriter lyrics, up-next cassettes. Parody albums, all drawn | Pull a record out of its sleeve, it lands on the platter and the tone arm drops the needle; scratch it with a finger |
 | 💡 | `habit_garden` | Habit tracker where every habit is a drawn plant on a windowsill | Check a habit and its plant grows a new leaf; a full week blooms into a flower with petals unfolding |
 
 ---
