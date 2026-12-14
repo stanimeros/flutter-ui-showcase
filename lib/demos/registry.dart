@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'banking_2100/banking_2100.dart';
+import 'cinema_tickets/cinema_tickets.dart';
 import 'wardrobe_2050/wardrobe_2050.dart';
 
 /// One screen animation. Every demo plays on its own and loops, so it can be
@@ -22,6 +23,12 @@ class Demo {
 
 /// Add new demos here (newest first).
 final demos = <Demo>[
+  Demo(
+    id: 'cinema_tickets',
+    title: 'Cinema Tickets',
+    description: '3D poster carousel, seat map, ticket you tear off',
+    builder: (_) => const CinemaTickets(),
+  ),
   Demo(
     id: 'wardrobe_2050',
     title: 'Wardrobe 2050',
