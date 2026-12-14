@@ -65,16 +65,17 @@ Status: 💡 idea · 🛠 building · ✅ built · 🎬 posted
 
 | Status | id | Concept | Hook |
 |---|---|---|---|
-| 💡 | `fitness_ring_day` | Fitness dashboard: rings, heart-rate line, step counter | Everything animates in on open |
-| 💡 | `music_player_vinyl` | Music player where the cover becomes a spinning vinyl, waveform scrubber | Cover → vinyl transition, waveform reacts |
-| 💡 | `smart_home_dial` | Thermostat dial with glow that changes warm/cool as you rotate | Drag dial, room color temperature shifts |
+| 💡 | `workout_live` | Live workout: body diagram whose muscles light up per set, rest-timer ring, heart rate on a live line | Finish a set and the worked muscles glow in, rest ring sweeps down |
+| 💡 | `smart_home` | House as an isometric 3D floor plan; tap a room to switch it on, thermostat dial per room | Room lights up and the glow spills into the next room; dial shifts it blue → orange |
 | 💡 | `weather_2100` | Weather app with drawn sky (rain, sun, fog) changing with time of day | Scrub through the day, sky repaints |
-| 💡 | `food_delivery_tracker` | Order tracker: map path draws, scooter moves, ETA counts down | Path draw + scooter along the curve |
+| 💡 | `food_delivery` | Order food: dish spins on the plate, extras pile on, checkout, then live tracking on a drawn city map | Map draws itself, scooter drives the streets, ETA counts down |
 | 💡 | `travel_boarding_pass` | Boarding pass that tears off with a perforated edge | Drag to tear, stub falls with physics |
-| 💡 | `ai_assistant_orb` | AI assistant screen with a breathing, voice-reactive orb | Orb morphs while "listening", text streams in |
+| ✅ | `ai_assistant` | AI assistant: living orb that listens (hold to talk), answers stream in and turn into rich cards that build themselves (forecast + plan, spending donut, nearby map with route) | Orb swells to centre while listening, then flies up as the answer streams and cards assemble |
 | ✅ | `cinema_tickets` | Movie tickets: 3D poster carousel → date/time + seat map in a curved hall → ticket prints out of a slot | Tap seats and they pop in the film's colour; drag the stub and the ticket tears off and falls |
 | ✅ | `vinyl_crate` | Vintage music player: library is a wooden crate of records you flip through, now-playing is a turntable with VU meters, volume knob, typewriter lyrics, up-next cassettes. Parody albums, all drawn | Pull a record out of its sleeve, it lands on the platter and the tone arm drops the needle; scratch it with a finger |
-| 💡 | `habit_garden` | Habit tracker where every habit is a drawn plant on a windowsill | Check a habit and its plant grows a new leaf; a full week blooms into a flower with petals unfolding |
+| 💡 | `dating_swipe` | Dating app: stack of profile cards you throw with physics, profile expands, chat | Swipe right and it's a match: the two cards collide and burst into hearts |
+| 💡 | `stay_booking` | Stay booking: map of price pins, listing, date range, reserve | Tap a pin and its card unfolds into the listing; reserve drops a key into your hand |
+| 💡 | `ride_hailing` | Ride app: route draws on the map, car types line up, slide to confirm, driver arrives | Car drives along the roads to you, driver card slides up |
 
 ---
 

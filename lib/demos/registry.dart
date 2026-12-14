@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'ai_assistant/ai_assistant.dart';
 import 'cinema_tickets/cinema_tickets.dart';
 import 'neon_bank/neon_bank.dart';
 import 'vinyl_crate/vinyl_crate.dart';
@@ -24,6 +25,12 @@ class Demo {
 
 /// Add new demos here (newest first).
 final demos = <Demo>[
+  Demo(
+    id: 'ai_assistant',
+    title: 'AI Assistant',
+    description: 'Living orb, hold to talk, answers that build into cards',
+    builder: (_) => const AiAssistant(),
+  ),
   Demo(
     id: 'vinyl_crate',
     title: 'Vinyl Crate',
