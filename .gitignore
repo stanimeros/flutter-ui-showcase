@@ -48,11 +48,11 @@ app.*.map.json
 .widget_preview/
 
 
-# wardrobe_2050 brand files are supplied locally, not committed
-assets/wardrobe_2050/**
-!assets/wardrobe_2050/.gitkeep
-!assets/wardrobe_2050/products/
-!assets/wardrobe_2050/products/.gitkeep
+# wardrobe_rail brand files are supplied locally, not committed
+assets/wardrobe_rail/**
+!assets/wardrobe_rail/.gitkeep
+!assets/wardrobe_rail/products/
+!assets/wardrobe_rail/products/.gitkeep
 
 # Local screen recordings
 /recordings/

@@ -20,6 +20,6 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    # Optional brand files for wardrobe_2050, see lib/demos/wardrobe_2050/brand_assets.dart
-    - assets/wardrobe_2050/
-    - assets/wardrobe_2050/products/
+    # Optional brand files for wardrobe_rail, see lib/demos/wardrobe_rail/brand_assets.dart
+    - assets/wardrobe_rail/
+    - assets/wardrobe_rail/products/

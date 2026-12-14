@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-/// Palette and type for the Wardrobe 2050 concept: paper, ink, hairlines.
+/// Palette and type for the Wardrobe Rail concept: paper, ink, hairlines.
 /// Didot for display, a light tracked sans for everything else.
 abstract final class F {
   static const paper = Color(0xFFF5F3EF);

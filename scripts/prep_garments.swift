@@ -4,7 +4,7 @@
 //   swift scripts/prep_garments.swift <raw_dir> [out_dir]
 //
 // Name the raw files by slug (coat.jpg, puffer_1.png …); the output keeps the
-// stem: <out_dir>/<stem>.png. Default out_dir: assets/wardrobe_2050/products.
+// stem: <out_dir>/<stem>.png. Default out_dir: assets/wardrobe_rail/products.
 import AppKit
 import CoreImage
 import Vision
@@ -15,7 +15,7 @@ guard args.count >= 2 else {
     exit(1)
 }
 let inDir = URL(fileURLWithPath: args[1])
-let outDir = URL(fileURLWithPath: args.count > 2 ? args[2] : "assets/wardrobe_2050/products")
+let outDir = URL(fileURLWithPath: args.count > 2 ? args[2] : "assets/wardrobe_rail/products")
 try FileManager.default.createDirectory(at: outDir, withIntermediateDirectories: true)
 
 let exts: Set<String> = ["jpg", "jpeg", "png", "webp", "heic", "avif"]

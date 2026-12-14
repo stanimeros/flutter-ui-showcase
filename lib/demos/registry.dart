@@ -1,8 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'banking_2100/banking_2100.dart';
+import 'neon_bank/neon_bank.dart';
 import 'cinema_tickets/cinema_tickets.dart';
-import 'wardrobe_2050/wardrobe_2050.dart';
+import 'wardrobe_rail/wardrobe_rail.dart';
 
 /// One screen animation. Every demo plays on its own and loops, so it can be
 /// recorded without touching the screen.
@@ -30,16 +30,16 @@ final demos = <Demo>[
     builder: (_) => const CinemaTickets(),
   ),
   Demo(
-    id: 'wardrobe_2050',
-    title: 'Wardrobe 2050',
+    id: 'wardrobe_rail',
+    title: 'Wardrobe Rail',
     description: 'Clothing rail shop: swinging hangers, hero lift, add to bag',
-    builder: (_) => const Wardrobe2050(),
+    builder: (_) => const WardrobeRail(),
   ),
   Demo(
-    id: 'banking_2100',
-    title: 'Banking 2100',
+    id: 'neon_bank',
+    title: 'Neon Bank',
     description: 'Orb unlock, holo card, orbit contacts, slide to send',
-    builder: (_) => const Banking2100(),
+    builder: (_) => const NeonBank(),
   ),
 ];
 

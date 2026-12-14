@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-/// Palette and type for the Banking 2100 concept.
+/// Palette and type for the Neon Bank concept.
 abstract final class B {
   static const bg = Color(0xFF05060A);
   static const cyan = Color(0xFF3DF2FF);

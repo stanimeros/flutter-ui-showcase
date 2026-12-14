@@ -8,16 +8,16 @@ import 'widgets/aurora_background.dart';
 
 enum _Stage { lock, home, send }
 
-/// Banking 2100: unlock → home → send → success → home.
+/// Neon Bank: unlock → home → send → success → home.
 /// The lock button on home returns to the start for another take.
-class Banking2100 extends StatefulWidget {
-  const Banking2100({super.key});
+class NeonBank extends StatefulWidget {
+  const NeonBank({super.key});
 
   @override
-  State<Banking2100> createState() => _Banking2100State();
+  State<NeonBank> createState() => _NeonBankState();
 }
 
-class _Banking2100State extends State<Banking2100> {
+class _NeonBankState extends State<NeonBank> {
   var _stage = _Stage.lock;
   var _balance = 248210.21;
 

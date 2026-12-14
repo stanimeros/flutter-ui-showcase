@@ -2,13 +2,13 @@ import 'package:flutter/services.dart';
 
 /// Optional brand files you drop in yourself (not shipped in the repo):
 ///
-/// - `assets/wardrobe_2050/logo.png`: wordmark, dark on transparent
-/// - `assets/wardrobe_2050/products/<slug>_<colour>.png`: cut-out photo per colour (0–3)
-/// - `assets/wardrobe_2050/products/<slug>.png`: one photo for all colours
+/// - `assets/wardrobe_rail/logo.png`: wordmark, dark on transparent
+/// - `assets/wardrobe_rail/products/<slug>_<colour>.png`: cut-out photo per colour (0–3)
+/// - `assets/wardrobe_rail/products/<slug>.png`: one photo for all colours
 ///
 /// Anything missing falls back to the typed wordmark / drawn garment.
 abstract final class BrandAssets {
-  static const root = 'assets/wardrobe_2050';
+  static const root = 'assets/wardrobe_rail';
   static const logo = '$root/logo.png';
 
   static var _available = <String>{};
